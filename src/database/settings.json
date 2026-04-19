@@ -1,0 +1,11 @@
+{
+  "verifyWelcomeMsg": "🎉 Bem-vindo ao Magnatas! Conta verificada com sucesso. Aproveite!",
+  "unverifiedRoleId": "",
+  "logChannelId": "",
+  "welcomeChannelId": "",
+  "magnataChannels": {
+    "geral": "#geral",
+    "calls": "#calls",
+    "painel": "#painel"
+  }
+}

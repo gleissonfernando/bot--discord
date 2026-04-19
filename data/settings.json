@@ -1,0 +1,13 @@
+{
+  "unverifiedRoleId": "",
+  "logChannelId": "",
+  "welcomeChannelId": "",
+  "alerts": [],
+  "autoMessages": {},
+  "magnataChannels": {
+    "geral": "#geral",
+    "calls": "#calls",
+    "painel": "#painel",
+    "lives": "#lives"
+  }
+}
